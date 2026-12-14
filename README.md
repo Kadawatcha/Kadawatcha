@@ -1,6 +1,6 @@
 # Kad en bref :
 
-Développeur passionné par la programmation qui code pour le plaisir.
+Développeur passionné par la programmation qui code pour le plaisir ; )
 
 ---
 
