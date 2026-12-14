@@ -1,6 +1,6 @@
 # Kad en bref :
 
-Développeur passionné par la programmation programmant pour le plaisir ; )
+Développeur passionné qui code pour le plaisir ; )
 
 ---
 
@@ -25,7 +25,7 @@ Développeur passionné par la programmation programmant pour le plaisir ; )
 > En tant que grand fan d'Android, j'ai décidé d'apprendre à développer des applications avec Jetpack Compose. C'est du travail et ça demande de la patience, mais le rendu au fur et à mesure en vaut vraiment la peine !
 
 
-**```Et puis on en apprend tous les jours dans tous les langages !```**
+**`Et puis on en apprend tous les jours dans tous les langages !`**
 
 ### ℹ️ Apprentissage
 
